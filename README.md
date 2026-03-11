@@ -1,17 +1,19 @@
-# MERN Todo App
+# MERN Todo Application
 
-A simple full-stack Todo application built using the MERN stack (MongoDB, Express, React, Node.js).  
-This project demonstrates basic CRUD operations with a clean and minimal interface.
+A full-stack task management application built using the MERN stack (**MongoDB, Express, React, Node.js**).  
+The system provides a RESTful API backend and a React-based frontend interface for creating, updating, and managing tasks.
+
+The application demonstrates client-server communication, persistent data storage with MongoDB, and dynamic UI updates through asynchronous API interactions.
 
 ---
 
 ## Features
 
-- Add new todos using an input box and add button
-- View a list of all todos
-- Mark todos as completed using a checkbox (strike-through effect)
-- Edit and save existing todos
-- Delete todos from the list
+- Create, edit, and delete tasks through a React-based interface
+- Toggle task completion status with persistent updates in MongoDB
+- RESTful API backend implemented with Node.js and Express
+- Structured data storage using MongoDB with Mongoose schemas
+- Asynchronous communication between React frontend and backend API
 
 ---
 
@@ -19,10 +21,11 @@ This project demonstrates basic CRUD operations with a clean and minimal interfa
 
 **Frontend**
 - React
+- HTML / CSS
 
 **Backend**
 - Node.js
-- Express
+- Express.js
 
 **Database**
 - MongoDB
@@ -30,19 +33,10 @@ This project demonstrates basic CRUD operations with a clean and minimal interfa
 
 ---
 
-## Functionality Overview
+## Application Architecture
 
-Each todo item includes:
-- Text content
-- Checkbox to mark as complete
-- Edit/Save button
-- Delete button
-
-The application performs basic CRUD operations:
-- Create → Add new todo
-- Read → Display todo list
-- Update → Edit text / toggle completion
-- Delete → Remove todo
+Each task is stored as a document in MongoDB and accessed through REST API endpoints built with Express.  
+The React frontend communicates with the backend using asynchronous HTTP requests to perform task creation, updates, and deletion while maintaining UI state dynamically.
 
 ---
 
@@ -70,16 +64,19 @@ npm start
 
 ---
 
-## What I Learned
-- Connecting a React frontend to a Node.js/Express backend
-- Performing CRUD operations with MongoDB
-- Managing state in a full-stack application
-- Structuring a basic MERN project
+## Key Takeaways
+
+- Designing a full-stack application using the MERN architecture
+- Implementing RESTful APIs with Node.js and Express
+- Managing persistent data using MongoDB and Mongoose
+- Handling client-server communication between React and backend services
 
 ---
 
 ## Project Status
-- Built as a learning project
-- Implements core full-stack functionality with a simple UI
+
+- Full-stack MERN task management application
+- Implements core CRUD functionality through a REST API
+- Designed as a foundational full-stack architecture
 
 ---
